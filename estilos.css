@@ -1,181 +1,38 @@
-
-/* ESTILOS DEL PORTAFOLIO DE ANA */
-
-/* Configuración general */
-* {
-  box-sizing: border-box;
-  scroll-behavior: smooth;
-}
-
-body {
-  font-family: 'Segoe UI', Arial, sans-serif;
+{
+  font-family: Arial, sans-serif;
   margin: 0;
-  color: #263746;
-  background: linear-gradient(135deg, #e9fafa, #f5f9ff);
-  line-height: 1.7;
+  color: #1e2a32;
+  background-color: #075B68;
 }
 
-/* Encabezado */
 header {
-  background: linear-gradient(135deg, #075b68, #0b9b9e);
-  color: white;
+  background-color: #123C48;
+  color: #E9FAFA;
   text-align: center;
-  padding: 40px 20px;
-  box-shadow: 0 5px 18px rgba(0, 80, 90, 0.2);
-  animation: aparecer 0.8s ease;
+  padding: 24px 16px;
 }
 
 header h1 {
-  margin: 0 0 18px;
-  font-size: 34px;
-  letter-spacing: 1px;
+  margin: 0 0 6px;
 }
 
-/* Menú de navegación */
-nav {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 12px;
-}
-
-nav a {
-  color: white;
-  text-decoration: none;
-  padding: 10px 20px;
-  border-radius: 25px;
-  font-weight: bold;
-  transition: 0.3s ease;
-}
-
-nav a:hover {
-  background: white;
-  color: #087b83;
-  transform: translateY(-3px);
-}
-
-/* Contenido principal */
 main {
-  max-width: 900px;
-  margin: 35px auto;
-  padding: 30px;
-  background: white;
-  border-radius: 18px;
-  box-shadow: 0 8px 25px rgba(0, 70, 80, 0.08);
-  animation: subir 0.8s ease;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 20px 16px;
 }
 
-main h2 {
-  color: #087f86;
-  font-size: 25px;
-}
-
-main p {
-  font-size: 16px;
-  color: #52636d;
-}
-
-/* Imágenes */
 img {
   max-width: 100%;
-  height: auto;
-  display: block;
-  margin: 20px auto;
-  border-radius: 15px;
-  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
-  transition: transform 0.4s ease;
-}
-
-img:hover {
-  transform: scale(1.03);
-}
-
-/* Tarjetas de proyectos */
-.proyecto {
-  background: #f0fbfb;
-  padding: 22px;
-  margin: 22px 0;
-  border-left: 5px solid #0b969b;
   border-radius: 12px;
-  transition: 0.3s ease;
 }
 
-.proyecto:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 8px 20px rgba(0, 100, 110, 0.12);
+h2 {
+  color: #263746;
 }
 
-.proyecto h2 {
-  margin-top: 0;
-  color: #087b83;
-}
-
-/* Enlaces dentro del contenido */
-main a {
-  color: #07878c;
-  font-weight: bold;
-  text-decoration: none;
-}
-
-main a:hover {
-  text-decoration: underline;
-}
-
-/* Pie de página */
 footer {
-  background: #123c48;
-  color: white;
   text-align: center;
-  padding: 22px;
-  margin-top: 40px;
-}
-
-/* Animaciones */
-@keyframes aparecer {
-  from {
-    opacity: 0;
-  }
-  to {
-    opacity: 1;
-  }
-}
-
-@keyframes subir {
-  from {
-    opacity: 0;
-    transform: translateY(20px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-/* Adaptación para celulares */
-@media (max-width: 600px) {
-  header {
-    padding: 28px 12px;
-  }
-
-  header h1 {
-    font-size: 26px;
-  }
-
-  nav {
-    gap: 5px;
-  }
-
-  nav a {
-    padding: 8px 12px;
-    font-size: 14px;
-  }
-
-  main {
-    margin: 18px 12px;
-    padding: 20px 16px;
-  }
-
-  main h2 {
-    font-size: 21px;
-  }
+  color: #5b6b73;
+  padding: 20px;
 }
